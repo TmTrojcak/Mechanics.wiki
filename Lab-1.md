@@ -24,6 +24,7 @@ https://colab.research.google.com/drive/1eOIIG4qSBzrEoB0hlHJbyLts9RpC_3mv?usp=sh
 
 ## Discussion-
 After analyzing our shot and the measurements of the court we were able to create a graph of the ball's trajectory as well as plot the location of the hoop.
+
 <img width="567" height="432" alt="image" src="https://github.com/user-attachments/assets/86a949cd-09e3-4dd6-b293-5124909987fb" />
 
 We were then able to model the shot using Monte Carlo, generating a large amount of random combinations of both initial velocity as well as angles for that initial velocity, red representing the missed shots and green representing the successful shots.
