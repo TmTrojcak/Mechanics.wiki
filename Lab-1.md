@@ -21,3 +21,14 @@ https://colab.research.google.com/drive/1ZofK59JL_JMlOzgDZyarQzhZ8i9jAGrz?usp=sh
 To model our Foul Shot we could use Monte Carlo which allowed us to generate a large number of combinations of both initial velocity as well as angles for that initial velocity. We were then able to plot the results, marking successful shots as green and failed shots as red.
 
 https://colab.research.google.com/drive/1eOIIG4qSBzrEoB0hlHJbyLts9RpC_3mv?usp=sharing
+
+## Discussion-
+After analyzing our shot and the measurements of the court we were able to create a graph of the ball's trajectory as well as plot the location of the hoop.
+<img width="567" height="432" alt="image" src="https://github.com/user-attachments/assets/86a949cd-09e3-4dd6-b293-5124909987fb" />
+
+We were then able to model the shot using Monte Carlo, generating a large amount of random combinations of both initial velocity as well as angles for that initial velocity, red representing the missed shots and green representing the successful shots.
+
+<img width="571" height="455" alt="image" src="https://github.com/user-attachments/assets/4fc456bb-9d1a-49d0-8a7d-747493963e60" />
+
+<img width="571" height="455" alt="image" src="https://github.com/user-attachments/assets/074a9763-7b47-42e3-a615-bcac469f476d" />
+
